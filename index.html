@@ -4,42 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#f3f1e8">
+<meta name="theme-color" content="#26323d">
 <title>Hemberedskap, sju dagar · Emma Atterfors</title>
 <meta name="description" content="Utgå från att ni i sju dagar saknar el, vatten i kranen, butiker och kortbetalning. En lista att bocka av, i ordning efter vad som är viktigast.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hemberedskap, sju dagar">
 <meta property="og:description" content="Utgå från att ni i sju dagar saknar el, vatten i kranen, butiker och kortbetalning. En lista att bocka av, i ordning efter vad som är viktigast.">
 <meta property="og:url" content="https://shinyhappydaniel.github.io/emma-hemberedskap/">
-<meta property="og:image" content="https://shinyhappydaniel.github.io/emma-hemberedskap/grafik/delning.png?v=3">
+<meta property="og:image" content="https://shinyhappydaniel.github.io/emma-hemberedskap/grafik/delning.png?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="grafik/favicon.svg?v=3" type="image/svg+xml">
-<link rel="apple-touch-icon" href="grafik/apple-touch-icon.png?v=3">
+<link rel="icon" href="grafik/favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="grafik/apple-touch-icon.png?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;1,500&display=swap">
 <style>
 :root{--papper:#f3f1e8;--blagra-900:#26323d;--blagra-600:#4f5d6a;--blekgul-300:#eada9c;--linje:rgba(38,50,61,.16)}
-.sida{--yta:var(--papper);--yta-text:var(--blagra-900);--yta-accent:var(--blagra-600);--yta-kant:var(--linje)}
-.sida.tema-bla{--yta:var(--blagra-900);--yta-text:var(--papper);--yta-accent:var(--blekgul-300);--yta-kant:transparent}
 *{box-sizing:border-box}
-html{background:var(--papper);scroll-behavior:smooth}
-body{margin:0;font-family:Archivo,system-ui,sans-serif;font-size:16px;line-height:1.45;color:var(--blagra-900);background:var(--papper);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+html{background:var(--blagra-900);scroll-behavior:smooth}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;font-size:16px;line-height:1.45;color:var(--blagra-900);background:var(--blagra-900);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 .sida{max-width:600px;margin:0 auto;background:var(--papper)}
-.hero{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:min(100svh,860px);padding:28px 24px 44px;background:var(--yta);color:var(--yta-text);border-bottom:1px solid var(--yta-kant)}
+@media (min-width:601px){html,body{background:var(--papper)}.sida{border-inline:1px solid var(--linje)}}  /* ytan runt mobilkolumnen på dator och surfplatta */
+.hero{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:min(100svh,860px);padding:28px 24px 44px;background:var(--blagra-900);color:var(--papper)}
 .hero .stjarna{position:absolute;top:0;right:-40px;height:100%;width:auto;pointer-events:none}
 .hero>:not(.stjarna){position:relative}
 .logo{display:block;width:148px;height:auto}
 .hero-text{margin-top:auto;padding-top:96px}
 h1{margin:0 0 22px;font-size:clamp(42px,12.6vw,68px);font-weight:600;line-height:1;letter-spacing:-.02em}
-h1 span{display:block;color:var(--yta-accent)}
+h1 span{display:block;color:var(--blekgul-300)}
 p,.text,.citat span{text-wrap:pretty}
 h1,h2{text-wrap:balance}
 .ingress{margin:0 0 44px;font-size:17px;line-height:1.5;max-width:30em}
 .citat{margin:0}
-.citat:before{content:"\201D";display:block;height:30px;font-size:68px;font-weight:600;line-height:.85;color:var(--yta-accent)}
+.citat:before{content:"\201D";display:block;height:30px;font-size:68px;font-weight:600;line-height:.85;color:var(--blekgul-300)}
 .citat p{margin:0;font-size:20px;font-style:italic;font-weight:500;line-height:1.35}
 .citat span{display:block;text-wrap:balance}
 .nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;background:var(--papper);border-bottom:1px solid var(--linje)}
@@ -80,7 +79,7 @@ h1,h2{text-wrap:balance}
 .kallor{margin:40px 24px 0;padding:20px 0 48px;border-top:1px solid var(--linje);font-size:13px;line-height:1.55;color:var(--blagra-600)}
 .etikett{margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
 .kallor p{margin:0}
-.fot{position:relative;overflow:hidden;display:flex;align-items:flex-end;height:300px;padding:0 24px 32px;background:var(--yta);border-top:1px solid var(--yta-kant)}
+.fot{position:relative;overflow:hidden;display:flex;align-items:flex-end;height:300px;padding:0 24px 32px;background:var(--blagra-900)}
 .fot .stjarna{position:absolute;top:-70px;right:-36px;height:620px;width:auto}
 .fot .logo{position:relative}
 </style>
@@ -88,8 +87,8 @@ h1,h2{text-wrap:balance}
 <body>
 <div class="sida">
 <header class="hero">
-<img class="stjarna" src="grafik/stjarna-gul.svg?v=3" alt="" />
-<img class="logo" src="grafik/logotyp-mork.svg?v=3" alt="Emma Atterfors" />
+<img class="stjarna" src="grafik/stjarna-omslag.svg?v=4" alt="" />
+<img class="logo" src="grafik/logotyp-ljus.svg?v=4" alt="Emma Atterfors" />
 <div class="hero-text">
 <h1>Hemberedskap <span>sju dagar</span></h1>
 <p class="ingress">Förberedda hushåll ger samhället tid att hjälpa dem som behöver det mest. Listan står i ordning efter vad som är viktigast, och varje rad säger varför den behövs.</p>
@@ -105,8 +104,8 @@ h1,h2{text-wrap:balance}
 <li><a href="#ljus"><span class="nr">7</span>Ljus</a></li>
 <li><a href="#kontanter"><span class="nr">8</span>Kontanter</a></li>
 <li><a href="#grannar"><span class="nr">9</span>Grannar</a></li>
-<li><a href="#ork"><span class="nr"><img src="grafik/symbol-mork.svg?v=3" alt="" /></span>Ork</a></li>
-<li><a href="#varmebolja"><span class="nr"><img src="grafik/symbol-mork.svg?v=3" alt="" /></span>Värmebölja</a></li>
+<li><a href="#ork"><span class="nr"><img src="grafik/symbol-mork.svg?v=4" alt="" /></span>Ork</a></li>
+<li><a href="#varmebolja"><span class="nr"><img src="grafik/symbol-mork.svg?v=4" alt="" /></span>Värmebölja</a></li>
 </ol><p class="raknare" aria-live="polite"><b data-antal="">0</b> / 45</p><span class="progress" aria-hidden="true"></span></nav>
 <main>
 <p class="intro"><b>Utgå från att ni i sju dagar saknar el, vatten i kranen, butiker och kortbetalning.</b> Börja med det som redan finns hemma och komplettera i lugn takt.</p>
@@ -203,13 +202,13 @@ h1,h2{text-wrap:balance}
 <li><label class="post"><input type="checkbox" id="grannar-4" /><span class="text"><b>Hör av dig till anhöriga.</b> <span class="bes">Den som är förberedd kan hjälpa den som inte är det.</span></span></label></li>
 </ul></section>
 <section class="avsnitt" id="ork" aria-labelledby="ork-rubrik">
-<h2 id="ork-rubrik"><span class="nr"><img src="grafik/symbol-mork.svg?v=3" alt="" /></span>Ork</h2>
+<h2 id="ork-rubrik"><span class="nr"><img src="grafik/symbol-mork.svg?v=4" alt="" /></span>Ork</h2>
 <p class="lead">En vecka i mörker och kyla prövar humöret, särskilt för barn.</p>
 <ul class="lista">
 <li><label class="post"><input type="checkbox" id="ork-1" /><span class="text"><b>Kortlek, spel och böcker.</b> <span class="bes">De ger rutiner och något att samlas kring.</span></span></label></li>
 </ul></section>
 <section class="avsnitt" id="varmebolja" aria-labelledby="varmebolja-rubrik">
-<h2 id="varmebolja-rubrik"><span class="nr"><img src="grafik/symbol-mork.svg?v=3" alt="" /></span>Vid värmebölja</h2>
+<h2 id="varmebolja-rubrik"><span class="nr"><img src="grafik/symbol-mork.svg?v=4" alt="" /></span>Vid värmebölja</h2>
 <p class="lead">Värme är påfrestande, särskilt för äldre, små barn och sjuka.</p>
 <ul class="lista">
 <li><label class="post"><input type="checkbox" id="varmebolja-1" /><span class="text"><b>Mer vatten än vanligt.</b> <span class="bes">Drick regelbundet.</span></span></label></li>
@@ -221,8 +220,8 @@ h1,h2{text-wrap:balance}
 <aside class="kallor"><p class="etikett">Källor</p><p>Myndigheten för civilt försvar (mcf.se): Grunder i hemberedskap, Tillgång till vatten, mat, värme och kommunikation i kris, Tvätt och toalett i kris, Medicin för en månad hemma, Förbered dig för värmebölja (granskade aug–okt 2026). Livsmedelsverket: Dricksvatten i dunk, Matförråd inför kris. Riksbanken: Rekommendationer till allmänheten om betalningar. Hämtat 13 dec 2026. Vattenmängderna för 2–4 personer är uträknade från 3–5 liter per person och dygn.</p></aside>
 </main>
 <footer class="fot">
-<img class="stjarna" src="grafik/stjarna-gul.svg?v=3" alt="" />
-<img class="logo" src="grafik/logotyp-mork.svg?v=3" alt="Emma Atterfors" />
+<img class="stjarna" src="grafik/stjarna-omslag.svg?v=4" alt="" />
+<img class="logo" src="grafik/logotyp-ljus.svg?v=4" alt="Emma Atterfors" />
 </footer></div>
 <script>
 (function(){
