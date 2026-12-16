@@ -33,10 +33,13 @@ body{margin:0;font-family:Archivo,system-ui,sans-serif;font-size:16px;line-heigh
 .hero-text{margin-top:auto;padding-top:96px}
 h1{margin:0 0 22px;font-size:clamp(42px,12.6vw,68px);font-weight:600;line-height:1;letter-spacing:-.02em}
 h1 span{display:block;color:var(--blekgul-300)}
+p,.text,.citat span{text-wrap:pretty}
+h1,h2{text-wrap:balance}
 .ingress{margin:0 0 44px;font-size:17px;line-height:1.5;max-width:30em}
 .citat{margin:0}
 .citat:before{content:"\201D";display:block;height:30px;font-size:68px;font-weight:600;line-height:.85;color:var(--blekgul-300)}
 .citat p{margin:0;font-size:20px;font-style:italic;font-weight:500;line-height:1.35}
+.citat span{display:block;text-wrap:balance}
 .nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;background:var(--papper);border-bottom:1px solid var(--linje)}
 .nav ol{flex:1;display:flex;gap:4px;margin:0;padding:8px 8px 8px 14px;list-style:none;overflow-x:auto;scrollbar-width:none}
 .nav ol::-webkit-scrollbar{display:none}
@@ -70,7 +73,7 @@ h1 span{display:block;color:var(--blekgul-300)}
 .post:has(input:checked) .text{opacity:.6}
 .summering{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:40px 24px 0;padding-top:20px;border-top:1.5px solid var(--blagra-900);font-size:15px}
 .summering p{margin:0}
-.knapp{min-height:44px;padding:0 18px;border:1.5px solid var(--blagra-900);border-radius:0;background:none;font:inherit;font-weight:500;color:var(--blagra-900);cursor:pointer}
+.knapp{flex:none;white-space:nowrap;min-height:44px;padding:0 18px;border:1.5px solid var(--blagra-900);border-radius:0;background:none;font:inherit;font-weight:500;color:var(--blagra-900);cursor:pointer}
 .knapp:hover{background:var(--blagra-900);color:var(--papper)}
 .kallor{margin:40px 24px 0;padding:20px 0 48px;border-top:1px solid var(--linje);font-size:13px;line-height:1.55;color:var(--blagra-600)}
 .etikett{margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
@@ -87,8 +90,8 @@ h1 span{display:block;color:var(--blekgul-300)}
 <img class="logo" src="grafik/logotyp-ljus.svg?v=2" alt="Emma Atterfors" />
 <div class="hero-text">
 <h1>Hemberedskap <span>sju dagar</span></h1>
-<p class="ingress">Förberedda hushåll ger samhället tid att hjälpa dem som behöver det mest. Listan står i ordning efter vad som är viktigast, och varje rad säger varför den behövs.</p>
-<blockquote class="citat"><p>Beredskap är inte en plan i en pärm. Det är människor som är förberedda.</p></blockquote>
+<p class="ingress">Förberedda hushåll ger samhället tid att hjälpa dem som behöver det mest. Listan står i ordning efter vad som är viktigast, och varje rad säger varför den behövs.</p>
+<blockquote class="citat"><p><span>Beredskap är inte en plan i en&nbsp;pärm.</span> <span>Det är människor som är&nbsp;förberedda.</span></p></blockquote>
 </div></header>
 <nav class="nav" aria-label="Avsnitt"><ol>
 <li><a href="#vatten"><span class="nr">1</span>Vatten</a></li>
@@ -104,116 +107,116 @@ h1 span{display:block;color:var(--blekgul-300)}
 <li><a href="#varmebolja"><span class="nr"><img src="grafik/symbol-mork.svg?v=2" alt="" /></span>Värmebölja</a></li>
 </ol><p class="raknare" aria-live="polite"><b data-antal="">0</b> / 45</p><span class="progress" aria-hidden="true"></span></nav>
 <main>
-<p class="intro"><b>Utgå från att ni i sju dagar saknar el, vatten i kranen, butiker och kortbetalning.</b> Börja med det som redan finns hemma och komplettera i lugn takt.</p>
+<p class="intro"><b>Utgå från att ni i sju dagar saknar el, vatten i kranen, butiker och kortbetalning.</b> Börja med det som redan finns hemma och komplettera i lugn takt.</p>
 <section class="avsnitt" id="vatten" aria-labelledby="vatten-rubrik">
 <h2 id="vatten-rubrik"><span class="nr">1</span>Vatten</h2>
-<p class="lead">Det viktigaste. Brist på vatten är mycket allvarligare än brist på mat. Räkna med 3–5 liter per person och dygn. Det räcker till dryck, matlagning och enkel hygien.</p>
+<p class="lead">Det viktigaste. Brist på vatten är mycket allvarligare än brist på mat. Räkna med 3–5 liter per person och dygn. Det räcker till dryck, matlagning och enkel hygien.</p>
 <table class="tabell"><thead><tr><th scope="col">Hushåll</th><th scope="col">Sju dagar</th></tr></thead><tbody>
 <tr><td>1 person</td><td>21–35 liter</td></tr>
 <tr><td>2 personer</td><td>42–70 liter</td></tr>
 <tr><td>3 personer</td><td>63–105 liter</td></tr>
 <tr><td>4 personer</td><td>84–140 liter</td></tr>
 </tbody></table>
-<p class="not">Mängden gäller allt vatten: dryck, matlagning och enkel hygien som tandborstning och att tvätta händerna. Dusch, bad och tvätt av kläder ryms inte, eftersom vattnet går först till att dricka och laga mat.</p>
+<p class="not">Mängden gäller allt vatten: dryck, matlagning och enkel hygien som tandborstning och att tvätta händerna. Dusch, bad och tvätt av kläder ryms inte, eftersom vattnet går först till att dricka och laga mat.</p>
 <ul class="lista">
-<li><label class="post"><input type="checkbox" id="vatten-1" /><span class="text"><b>Dunkar eller flaskor med dricksvatten.</b> <span class="bes">Fyllda med kranvatten och förvarade mörkt och svalt håller de ofta i flera månader.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="vatten-2" /><span class="text"><b>PET-flaskor med vatten i frysen.</b> <span class="bes">De blir extra vatten och håller samtidigt frysen kall. Fyll inte ända upp, eftersom vattnet utvidgas när det fryser.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="vatten-3" /><span class="text"><b>Hink med lock och tomma dunkar.</b> <span class="bes">Kommunen kan ställa ut vattentankar, men du behöver egna kärl att bära hem vattnet i.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="vatten-4" /><span class="text"><b>Möjlighet att koka vatten.</b> <span class="bes">Vatten från sjö, snö eller is måste kokas tills det bubblar kraftigt innan det går att dricka.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="vatten-5" /><span class="text"><b>Kontroll en till två gånger per år.</b> <span class="bes">Vatten har inget fast bäst före-datum. Titta, lukta och smaka, och byt vid behov.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="vatten-1" /><span class="text"><b>Dunkar eller flaskor med dricksvatten.</b> <span class="bes">Fyllda med kranvatten och förvarade mörkt och svalt håller de ofta i flera månader.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="vatten-2" /><span class="text"><b>PET-flaskor med vatten i frysen.</b> <span class="bes">De blir extra vatten och håller samtidigt frysen kall. Fyll inte ända upp, eftersom vattnet utvidgas när det fryser.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="vatten-3" /><span class="text"><b>Hink med lock och tomma dunkar.</b> <span class="bes">Kommunen kan ställa ut vattentankar, men du behöver egna kärl att bära hem vattnet i.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="vatten-4" /><span class="text"><b>Möjlighet att koka vatten.</b> <span class="bes">Vatten från sjö, snö eller is måste kokas tills det bubblar kraftigt innan det går att dricka.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="vatten-5" /><span class="text"><b>Kontroll en till två gånger per år.</b> <span class="bes">Vatten har inget fast bäst före-datum. Titta, lukta och smaka, och byt vid behov.</span></span></label></li>
 </ul></section>
 <section class="avsnitt" id="varme" aria-labelledby="varme-rubrik">
 <h2 id="varme-rubrik"><span class="nr">2</span>Värme</h2>
-<p class="lead">En bostad utan el blir snabbt kall på vintern.</p>
+<p class="lead">En bostad utan el blir snabbt kall på vintern.</p>
 <ul class="lista">
-<li><label class="post"><input type="checkbox" id="varme-1" /><span class="text"><b>Sovsäckar, filtar och liggunderlag.</b> <span class="bes">Golven blir kalla först, och den som ligger isolerat håller värmen.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="varme-2" /><span class="text"><b>Kläder i ull, mössa, vantar och tjocka strumpor.</b> <span class="bes">Flera lager på varandra ger luft som kroppen värmer upp. Ha ull närmast kroppen.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="varme-3" /><span class="text"><b>Ett rum att samla hushållet i.</b> <span class="bes">Flera personer i ett litet rum håller värmen bättre. Häng filtar för fönstren.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="varme-4" /><span class="text"><b>Alternativ värmekälla med bränsle.</b> <span class="bes">Det kan vara en kamin, en kakelugn eller en fotogen- eller gasolvärmare. Följ anvisningarna och vädra regelbundet för syrets skull.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="varme-5" /><span class="text"><b>Brandsläckare.</b> <span class="bes">Risken för brand ökar när ljus, bränsle och öppen låga används inomhus.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="varme-1" /><span class="text"><b>Sovsäckar, filtar och liggunderlag.</b> <span class="bes">Golven blir kalla först, och den som ligger isolerat håller värmen.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="varme-2" /><span class="text"><b>Kläder i ull, mössa, vantar och tjocka strumpor.</b> <span class="bes">Flera lager på varandra ger luft som kroppen värmer upp. Ha ull närmast kroppen.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="varme-3" /><span class="text"><b>Ett rum att samla hushållet i.</b> <span class="bes">Flera personer i ett litet rum håller värmen bättre. Häng filtar för fönstren.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="varme-4" /><span class="text"><b>Alternativ värmekälla med bränsle.</b> <span class="bes">Det kan vara en kamin, en kakelugn eller en fotogen- eller gasolvärmare. Följ anvisningarna och vädra regelbundet för syrets skull.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="varme-5" /><span class="text"><b>Brandsläckare.</b> <span class="bes">Risken för brand ökar när ljus, bränsle och öppen låga används inomhus.</span></span></label></li>
 </ul></section>
 <section class="avsnitt" id="mediciner" aria-labelledby="mediciner-rubrik">
 <h2 id="mediciner-rubrik"><span class="nr">3</span>Mediciner</h2>
-<p class="lead">Den som tar receptbelagd medicin regelbundet bör ha för en månad hemma. Det är Socialstyrelsens rekommendation.</p>
+<p class="lead">Den som tar receptbelagd medicin regelbundet bör ha för en månad hemma. Det är Socialstyrelsens rekommendation.</p>
 <ul class="lista">
 <li><label class="post"><input type="checkbox" id="mediciner-1" /><span class="text"><b>Receptbelagda läkemedel för en månad.</b> <span class="bes">Det gäller till exempel medicin vid högt blodtryck, hjärtsjukdom, astma eller diabetes. Använd de äldsta förpackningarna först.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="mediciner-2" /><span class="text"><b>Förbrukningsartiklar du fått utskrivna.</b> <span class="bes">Det kan till exempel vara utrustning för att mäta blodsockret.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="mediciner-3" /><span class="text"><b>Första hjälpen och sårvård.</b> <span class="bes">Vården kan vara svår att nå, och små skador behöver tas om hand hemma.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="mediciner-2" /><span class="text"><b>Förbrukningsartiklar du fått utskrivna.</b> <span class="bes">Det kan till exempel vara utrustning för att mäta blodsockret.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="mediciner-3" /><span class="text"><b>Första hjälpen och sårvård.</b> <span class="bes">Vården kan vara svår att nå, och små skador behöver tas om hand hemma.</span></span></label></li>
 </ul></section>
 <section class="avsnitt" id="mat" aria-labelledby="mat-rubrik">
 <h2 id="mat-rubrik"><span class="nr">4</span>Mat</h2>
-<p class="lead">Mat för sju dagar som tål rumstemperatur och går att äta direkt eller med lite vatten. En vuxen behöver ungefär 1 800–2 800 kcal per dag.</p>
+<p class="lead">Mat för sju dagar som tål rumstemperatur och går att äta direkt eller med lite vatten. En vuxen behöver ungefär 1 800–2 800 kcal per dag.</p>
 <ul class="lista">
-<li><label class="post"><input type="checkbox" id="mat-1" /><span class="text"><b>Konserver.</b> <span class="bes">De håller länge och kan ätas kalla, till exempel fisk, bönor, soppa och frukt.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="mat-2" /><span class="text"><b>Torrvaror.</b> <span class="bes">De tar liten plats och håller länge, till exempel pasta, gryn, hårt bröd och mjölkpulver.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="mat-3" /><span class="text"><b>Energirik mat.</b> <span class="bes">Den ger mycket energi i liten volym, till exempel nötter, torkad frukt och choklad.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="mat-4" /><span class="text"><b>Barnmat, specialkost och mat till husdjur.</b> <span class="bes">Det som en enskild person i hushållet behöver går inte att låna av grannen.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="mat-5" /><span class="text"><b>Stormkök eller grill, bränsle och tändstickor.</b> <span class="bes">Spisen fungerar inte utan el. Laga helst maten utomhus, och aldrig nära skåp eller fläkt.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="mat-6" /><span class="text"><b>Ät kylen och frysen först.</b> <span class="bes">En stängd frys håller kylan i ett par dygn.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="mat-1" /><span class="text"><b>Konserver.</b> <span class="bes">De håller länge och kan ätas kalla, till exempel fisk, bönor, soppa och frukt.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="mat-2" /><span class="text"><b>Torrvaror.</b> <span class="bes">De tar liten plats och håller länge, till exempel pasta, gryn, hårt bröd och mjölkpulver.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="mat-3" /><span class="text"><b>Energirik mat.</b> <span class="bes">Den ger mycket energi i liten volym, till exempel nötter, torkad frukt och choklad.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="mat-4" /><span class="text"><b>Barnmat, specialkost och mat till husdjur.</b> <span class="bes">Det som en enskild person i hushållet behöver går inte att låna av grannen.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="mat-5" /><span class="text"><b>Stormkök eller grill, bränsle och tändstickor.</b> <span class="bes">Spisen fungerar inte utan el. Laga helst maten utomhus, och aldrig nära skåp eller fläkt.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="mat-6" /><span class="text"><b>Ät kylen och frysen först.</b> <span class="bes">En stängd frys håller kylan i ett par dygn.</span></span></label></li>
 </ul></section>
 <section class="avsnitt" id="information" aria-labelledby="information-rubrik">
-<h2 id="information-rubrik"><span class="nr">5</span>Information och kontakt</h2>
-<p class="lead">När el och mobilnät slutar fungera behöver du ändå få veta vad som händer och kunna nå dina närmaste.</p>
+<h2 id="information-rubrik"><span class="nr">5</span>Information och kontakt</h2>
+<p class="lead">När el och mobilnät slutar fungera behöver du ändå få veta vad som händer och kunna nå dina närmaste.</p>
 <ul class="lista">
-<li><label class="post"><input type="checkbox" id="information-1" /><span class="text"><b>Radio på batteri, vev eller solcell.</b> <span class="bes">Sveriges Radio P4 sänder även i kris och berättar var du hämtar vatten och får hjälp. Bilradion fungerar också.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="information-2" /><span class="text"><b>Laddade powerbanks och en billaddare till mobilen.</b> <span class="bes">Mobilen är din länk till anhöriga så länge näten fungerar.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="information-3" /><span class="text"><b>Viktiga telefonnummer på papper.</b> <span class="bes">Om din mobil dör kan du låna någon annans, men bara om du kan numren. Andra operatörers nät kan fungera när ditt ligger nere.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="information-4" /><span class="text"><b>En bestämd mötesplats.</b> <span class="bes">Om ni inte når varandra vet alla ändå vart de ska ta sig.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="information-5" /><span class="text"><b>Var kommunens trygghetspunkt finns.</b> <span class="bes">Där finns information, värme, dricksvatten och möjlighet att ladda mobilen. Det är ofta en skola, en idrottshall eller en kyrka.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="information-6" /><span class="text"><b>Närmaste brandstation.</b> <span class="bes">Går det inte att ringa 112 finns en nödtelefon där.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="information-7" /><span class="text"><b>113 13 och krisinformation.se.</b> <span class="bes">Numret och webbplatsen samlar bekräftad information från myndigheterna.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="information-1" /><span class="text"><b>Radio på batteri, vev eller solcell.</b> <span class="bes">Sveriges Radio P4 sänder även i kris och berättar var du hämtar vatten och får hjälp. Bilradion fungerar också.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="information-2" /><span class="text"><b>Laddade powerbanks och en billaddare till mobilen.</b> <span class="bes">Mobilen är din länk till anhöriga så länge näten fungerar.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="information-3" /><span class="text"><b>Viktiga telefonnummer på papper.</b> <span class="bes">Om din mobil dör kan du låna någon annans, men bara om du kan numren. Andra operatörers nät kan fungera när ditt ligger nere.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="information-4" /><span class="text"><b>En bestämd mötesplats.</b> <span class="bes">Om ni inte når varandra vet alla ändå vart de ska ta sig.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="information-5" /><span class="text"><b>Var kommunens trygghetspunkt finns.</b> <span class="bes">Där finns information, värme, dricksvatten och möjlighet att ladda mobilen. Det är ofta en skola, en idrottshall eller en kyrka.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="information-6" /><span class="text"><b>Närmaste brandstation.</b> <span class="bes">Går det inte att ringa 112 finns en nödtelefon där.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="information-7" /><span class="text"><b>113 13 och krisinformation.se.</b> <span class="bes">Numret och webbplatsen samlar bekräftad information från myndigheterna.</span></span></label></li>
 </ul></section>
 <section class="avsnitt" id="toalett" aria-labelledby="toalett-rubrik">
-<h2 id="toalett-rubrik"><span class="nr">6</span>Toalett och hygien</h2>
-<p class="lead">Utgå från att det inte går att spola. Fortsätter man använda toaletten som vanligt blir det snabbt stopp i avloppet, särskilt i flerbostadshus.</p>
+<h2 id="toalett-rubrik"><span class="nr">6</span>Toalett och hygien</h2>
+<p class="lead">Utgå från att det inte går att spola. Fortsätter man använda toaletten som vanligt blir det snabbt stopp i avloppet, särskilt i flerbostadshus.</p>
 <ul class="lista">
-<li><label class="post"><input type="checkbox" id="toalett-1" /><span class="text"><b>Kraftiga, gärna nedbrytbara påsar att lägga i toalettstolen.</b> <span class="bes">Bajset samlas i påsen, som knyts ihop efter varje besök.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="toalett-2" /><span class="text"><b>Något som binder fukt och lukt.</b> <span class="bes">Strö kattsand, kompostströ eller sågspån över innan påsen knyts.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="toalett-3" /><span class="text"><b>Hink med tätt lock.</b> <span class="bes">Lägg använt toalettpapper och påsar i hinken, så att lukten inte sprids i bostaden.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="toalett-4" /><span class="text"><b>Toalettpapper, våtservetter och handsprit.</b> <span class="bes">Handhygienen skyddar mot magsjuka när vattnet inte räcker till att tvätta händerna.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="toalett-5" /><span class="text"><b>Tvättlapp och tvål.</b> <span class="bes">Ansikte, händer, armhålor, underliv och fötter går att tvätta med en skvätt vatten.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="toalett-6" /><span class="text"><b>Blöjor och mensskydd.</b></span></label></li>
-<li><label class="post"><input type="checkbox" id="toalett-7" /><span class="text"><b>Kommunens besked om avfallet.</b> <span class="bes">Varje kommun bestämmer var påsarna ska lämnas.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="toalett-1" /><span class="text"><b>Kraftiga, gärna nedbrytbara påsar att lägga i toalettstolen.</b> <span class="bes">Bajset samlas i påsen, som knyts ihop efter varje besök.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="toalett-2" /><span class="text"><b>Något som binder fukt och lukt.</b> <span class="bes">Strö kattsand, kompostströ eller sågspån över innan påsen knyts.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="toalett-3" /><span class="text"><b>Hink med tätt lock.</b> <span class="bes">Lägg använt toalettpapper och påsar i hinken, så att lukten inte sprids i bostaden.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="toalett-4" /><span class="text"><b>Toalettpapper, våtservetter och handsprit.</b> <span class="bes">Handhygienen skyddar mot magsjuka när vattnet inte räcker till att tvätta händerna.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="toalett-5" /><span class="text"><b>Tvättlapp och tvål.</b> <span class="bes">Ansikte, händer, armhålor, underliv och fötter går att tvätta med en skvätt vatten.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="toalett-6" /><span class="text"><b>Blöjor och mensskydd.</b></span></label></li>
+<li><label class="post"><input type="checkbox" id="toalett-7" /><span class="text"><b>Kommunens besked om avfallet.</b> <span class="bes">Varje kommun bestämmer var påsarna ska lämnas.</span></span></label></li>
 </ul></section>
 <section class="avsnitt" id="ljus" aria-labelledby="ljus-rubrik">
 <h2 id="ljus-rubrik"><span class="nr">7</span>Ljus</h2>
-<p class="lead">Mörkret kommer tidigt på vintern, och utan ljus ökar risken för olyckor.</p>
+<p class="lead">Mörkret kommer tidigt på vintern, och utan ljus ökar risken för olyckor.</p>
 <ul class="lista">
-<li><label class="post"><input type="checkbox" id="ljus-1" /><span class="text"><b>Ficklampa och pannlampa med extra batterier.</b> <span class="bes">De är säkrare än levande ljus, och pannlampan lämnar händerna fria.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="ljus-2" /><span class="text"><b>Värmeljus, stearinljus och tändstickor.</b> <span class="bes">De ger både ljus och lite värme. Ställ dem glest och långt från gardiner, och släck dem innan du somnar.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="ljus-1" /><span class="text"><b>Ficklampa och pannlampa med extra batterier.</b> <span class="bes">De är säkrare än levande ljus, och pannlampan lämnar händerna fria.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="ljus-2" /><span class="text"><b>Värmeljus, stearinljus och tändstickor.</b> <span class="bes">De ger både ljus och lite värme. Ställ dem glest och långt från gardiner, och släck dem innan du somnar.</span></span></label></li>
 </ul></section>
 <section class="avsnitt" id="kontanter" aria-labelledby="kontanter-rubrik">
 <h2 id="kontanter-rubrik"><span class="nr">8</span>Kontanter</h2>
-<p class="lead">Kort, Swish och bankomater fungerar inte utan el och nät.</p>
+<p class="lead">Kort, Swish och bankomater fungerar inte utan el och nät.</p>
 <ul class="lista">
-<li><label class="post"><input type="checkbox" id="kontanter-1" /><span class="text"><b>1 000 kr per vuxen.</b> <span class="bes">Det är Riksbankens rekommendation. Två vuxna behöver 2 000 kr, tre vuxna 3 000 kr och fyra vuxna 4 000 kr.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="kontanter-1" /><span class="text"><b>1 000 kr per vuxen.</b> <span class="bes">Det är Riksbankens rekommendation. Två vuxna behöver 2 000 kr, tre vuxna 3 000 kr och fyra vuxna 4 000 kr.</span></span></label></li>
 </ul></section>
 <section class="avsnitt" id="grannar" aria-labelledby="grannar-rubrik">
-<h2 id="grannar-rubrik"><span class="nr">9</span>Grannar och gemenskap</h2>
-<p class="lead">Den hjälp som kommer först i en kris finns oftast närmast, hos grannarna.</p>
+<h2 id="grannar-rubrik"><span class="nr">9</span>Grannar och gemenskap</h2>
+<p class="lead">Den hjälp som kommer först i en kris finns oftast närmast, hos grannarna.</p>
 <ul class="lista">
-<li><label class="post"><input type="checkbox" id="grannar-1" /><span class="text"><b>Vet vem i närheten som kan vad.</b> <span class="bes">Ta reda på vem som arbetar i vården, kan el eller har verktyg. Det tar några minuter i dag och kan vara avgörande i en kris.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="grannar-2" /><span class="text"><b>Vet vem som behöver hjälp.</b> <span class="bes">Det kan vara äldre, sjuka och ensamstående föräldrar i huset eller på gatan.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="grannar-3" /><span class="text"><b>Byt telefonnummer med grannarna.</b> <span class="bes">Skriv in dem på papperslappen med viktiga nummer.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="grannar-4" /><span class="text"><b>Hör av dig till anhöriga.</b> <span class="bes">Den som är förberedd kan hjälpa den som inte är det.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="grannar-1" /><span class="text"><b>Vet vem i närheten som kan vad.</b> <span class="bes">Ta reda på vem som arbetar i vården, kan el eller har verktyg. Det tar några minuter i dag och kan vara avgörande i en kris.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="grannar-2" /><span class="text"><b>Vet vem som behöver hjälp.</b> <span class="bes">Det kan vara äldre, sjuka och ensamstående föräldrar i huset eller på gatan.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="grannar-3" /><span class="text"><b>Byt telefonnummer med grannarna.</b> <span class="bes">Skriv in dem på papperslappen med viktiga nummer.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="grannar-4" /><span class="text"><b>Hör av dig till anhöriga.</b> <span class="bes">Den som är förberedd kan hjälpa den som inte är det.</span></span></label></li>
 </ul></section>
 <section class="avsnitt" id="ork" aria-labelledby="ork-rubrik">
 <h2 id="ork-rubrik"><span class="nr"><img src="grafik/symbol-mork.svg?v=2" alt="" /></span>Ork</h2>
-<p class="lead">En vecka i mörker och kyla prövar humöret, särskilt för barn.</p>
+<p class="lead">En vecka i mörker och kyla prövar humöret, särskilt för barn.</p>
 <ul class="lista">
-<li><label class="post"><input type="checkbox" id="ork-1" /><span class="text"><b>Kortlek, spel och böcker.</b> <span class="bes">De ger rutiner och något att samlas kring.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="ork-1" /><span class="text"><b>Kortlek, spel och böcker.</b> <span class="bes">De ger rutiner och något att samlas kring.</span></span></label></li>
 </ul></section>
 <section class="avsnitt" id="varmebolja" aria-labelledby="varmebolja-rubrik">
-<h2 id="varmebolja-rubrik"><span class="nr"><img src="grafik/symbol-mork.svg?v=2" alt="" /></span>Vid värmebölja</h2>
-<p class="lead">Värme är påfrestande, särskilt för äldre, små barn och sjuka.</p>
+<h2 id="varmebolja-rubrik"><span class="nr"><img src="grafik/symbol-mork.svg?v=2" alt="" /></span>Vid värmebölja</h2>
+<p class="lead">Värme är påfrestande, särskilt för äldre, små barn och sjuka.</p>
 <ul class="lista">
-<li><label class="post"><input type="checkbox" id="varmebolja-1" /><span class="text"><b>Mer vatten än vanligt.</b> <span class="bes">Drick regelbundet.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="varmebolja-2" /><span class="text"><b>Mediciner under 25 grader.</b> <span class="bes">Vissa läkemedel tar skada av värme.</span></span></label></li>
-<li><label class="post"><input type="checkbox" id="varmebolja-3" /><span class="text"><b>Stäng ute värmen dagtid och vädra nattetid.</b></span></label></li>
-<li><label class="post"><input type="checkbox" id="varmebolja-4" /><span class="text"><b>Hör av dig till äldre och sjuka.</b> <span class="bes">Fråga hur de mår och om de dricker.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="varmebolja-1" /><span class="text"><b>Mer vatten än vanligt.</b> <span class="bes">Drick regelbundet.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="varmebolja-2" /><span class="text"><b>Mediciner under 25 grader.</b> <span class="bes">Vissa läkemedel tar skada av värme.</span></span></label></li>
+<li><label class="post"><input type="checkbox" id="varmebolja-3" /><span class="text"><b>Stäng ute värmen dagtid och vädra nattetid.</b></span></label></li>
+<li><label class="post"><input type="checkbox" id="varmebolja-4" /><span class="text"><b>Hör av dig till äldre och sjuka.</b> <span class="bes">Fråga hur de mår och om de dricker.</span></span></label></li>
 </ul></section>
-<div class="summering"><p>Du har bockat av <b data-antal="">0</b> av 45.</p><button class="knapp" type="button">Börja om</button></div>
-<aside class="kallor"><p class="etikett">Källor</p><p>Myndigheten för civilt försvar (mcf.se): Grunder i hemberedskap, Tillgång till vatten, mat, värme och kommunikation i kris, Tvätt och toalett i kris, Medicin för en månad hemma, Förbered dig för värmebölja (granskade aug–okt 2026). Livsmedelsverket: Dricksvatten i dunk, Matförråd inför kris. Riksbanken: Rekommendationer till allmänheten om betalningar. Hämtat 13 dec 2026. Vattenmängderna för 2–4 personer är uträknade från 3–5 liter per person och dygn.</p></aside>
+<div class="summering"><p>Du har bockat av <b data-antal="">0</b> av&nbsp;45.</p><button class="knapp" type="button">Börja om</button></div>
+<aside class="kallor"><p class="etikett">Källor</p><p>Myndigheten för civilt försvar (mcf.se): Grunder i hemberedskap, Tillgång till vatten, mat, värme och kommunikation i kris, Tvätt och toalett i kris, Medicin för en månad hemma, Förbered dig för värmebölja (granskade aug–okt 2026). Livsmedelsverket: Dricksvatten i dunk, Matförråd inför kris. Riksbanken: Rekommendationer till allmänheten om betalningar. Hämtat 13 dec 2026. Vattenmängderna för 2–4 personer är uträknade från 3–5 liter per person och dygn.</p></aside>
 </main>
 <footer class="fot">
 <img class="stjarna" src="grafik/stjarna-omslag.svg?v=2" alt="" />
